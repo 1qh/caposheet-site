@@ -18,4 +18,4 @@ Write to **laiquanghuy@icloud.com** with your device, the app version and, if yo
 
 ## Privacy
 
-Caposheet collects no data. Read the [privacy policy](privacy.html).
+Caposheet collects no data. Read the [privacy policy](privacy.md).
