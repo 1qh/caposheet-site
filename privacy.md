@@ -22,4 +22,4 @@ On iPad and iPhone the app connects only to Apple, to check a purchase. On Mac i
 
 ## Contact
 
-The developer is Huy Lai. Write to laiquanghuy@icloud.com with any question about this policy.
+The developer is Lai Quang Huy. Write to laiquanghuy@icloud.com with any question about this policy.
